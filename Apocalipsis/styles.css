@@ -1,0 +1,354 @@
+body{
+    font-family: tahoma;
+    background-color: #33312F;
+    margin: 0;
+    overflow: hidden;
+    
+}
+
+header{
+    font-size: 42px;
+    font-weight: bold;
+    color: #3CDE0B;
+    text-align: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.rectangulo {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    background-color: transparent;
+    width: 100%;
+}
+
+.seccion1 {
+    flex: 1;
+    margin-top: 70px;
+    display: flex;
+    justify-content: flex-start;    
+    flex-direction: column;
+    align-items: end;
+}
+.seccion2 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.seccion3 {
+    margin-top: 70px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: start;
+}
+
+
+/* contenedor general */
+.contenedor{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    
+}
+
+/* puerta */
+.puerta img{
+    height: 400px;
+    width: 270px;
+    margin-top: 20px;
+    
+}
+
+/* columna de iconos */
+.iconos{
+    display: flex;
+    
+    gap: 25px;
+}
+
+/* imagenes iconos */
+.iconos img{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    
+    opacity: 0.35;
+    filter: grayscale(100%);
+    transition: all .3s;
+}
+.iconos img.activo{
+    opacity: 1;
+    filter: none;
+    transform: scale(1.1);
+}
+/* agrupa indicador + puerta */
+.panel-puerta{
+    display: flex;
+    flex-direction: column;
+    align-items:   center;
+}
+.cambiar{
+    height: 12px;
+    width: 10px;
+}
+.boton{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+}
+
+
+/* indicador arriba de la puerta */
+.zombie-indicador{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+/* tamaño del zombie */
+.zombie-indicador img{
+    width: 55px;
+}
+
+/* numero rojo */
+#contador{
+    color: red;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+/* BOTÓN */
+#btnSupervivientes{
+  position: relative;
+  bottom: 200px; /* máximo 200px del borde inferior */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #3CDE0B;
+  color: #000000;
+  font-family: Tahoma;
+  font-size: 36px;
+  padding: 15px 40px;
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
+  margin-top: 250px;
+
+}
+
+/* MODAL FONDO */
+.modal{
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* CONTENIDO MODAL */
+.modal-contenido{
+  background-color: #222222;
+  padding: 30px;
+  width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  font-family: Tahoma;
+}
+
+/* TITULO */
+.modal-contenido h2{
+  font-size: 28px;
+  margin-bottom: 20px;
+    color: #3CDE0B;
+
+}
+
+/* PERFILES */
+.perfil{
+  border: 2px solid #3CDE0B;
+  padding: 15px;
+  margin-bottom: 15px;
+  
+  display: flex;
+  font-size: 25px;
+  color: #3CDE0B;
+  text-align: left;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+/* ESTADO INFECTADO */
+.infectado{
+  border: 2px solid #DE0B0B;
+  color: #DE0B0B;
+}
+
+/* ESTADO MUERTO */
+.muerto{
+  border: 2px solid #DDDDDD;
+  color: #DDDDDD;
+}
+
+#btnAgregar{
+    display: block;
+    margin: 20px auto 0 auto;
+    background-color: #3CDE0B;
+    color: #000;
+    font-size: 22px;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+/* contenedor texto */
+.datos{
+    text-align: left;
+    flex: 1;
+}
+
+/* botones tarjeta */
+.botones{
+    display: flex;
+    gap: 35px;
+    margin-top: 90px;
+    margin-right: 10px;
+    
+}
+
+.btnCerrar{
+    display: block;
+    margin: 25px auto 0 auto;
+    padding: 12px 40px;
+
+    background-color: #DE0B0B;
+    color: #ffffff;
+
+    font-family: Tahoma;
+    font-size: 20px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+
+    transition: all .3s ease;
+}
+
+.btnCerrar:hover{
+    background-color: #a80000;
+    transform: scale(1.05);
+}
+
+.btnEditar,
+.btnEliminar{
+    width: 50px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btnEditar{
+    background-color: #28DE0B;
+}
+
+.btnEliminar{
+    background-color: #DE0B0B;
+}
+
+/* tamaño de icono */
+.btnEditar img,
+.btnEliminar img{
+    width: 70px;
+    height: 70px;
+}
+
+
+
+
+#contenedorBarra{
+    width: 70%;
+    height: 450px;
+    background-color: rgb(63, 63, 63);
+    position: relative;
+
+}
+#barraAgua{
+    width: 100%;
+    height: 100%;
+    background-color: #40B4FB;
+    position: absolute;
+    bottom: 0;  
+}
+#barraComida{
+    width: 100%;
+    height: 100%;
+    background-color: #F5C629;
+    position: absolute;
+    bottom: 0;
+    transition: height 0.5s ease;
+}
+
+.info{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    z-index: 2;
+}
+
+.control{
+    width: 70%;
+}
+
+#perilla{
+    width: 100%;
+    appearance: none;
+    height: 10px;
+    border-radius: 10px;
+    background: #ccc;
+    outline: none;
+}   
+
+#contenedorBarra{
+    width: 70%;
+}
+#contenedorBarra{
+    width: 220px;
+    height: 450px;
+}
+
+.control{
+    width: 220px;
+}
+
+#perillaC{
+    width: 100%;
+    appearance: none;
+    height: 10px;
+    border-radius: 10px;
+    background: #ccc;
+    outline: none;
+}

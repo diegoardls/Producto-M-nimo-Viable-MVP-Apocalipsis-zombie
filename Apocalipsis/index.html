@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Apocalipsis</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <p>Bunker Alpha Command</p>
+    </header>
+
+    <div class="rectangulo">
+        
+        <div class="seccion1">
+            <div id="contenedorBarra">
+                <div id="barraAgua"></div>
+                <div class="info">
+                    💧<br>
+                    <span id="litros">500Lts</span><br>
+                    <span id="porcentajeA">100%</span>
+                </div>
+            </div>
+            <div class="control">
+                <input type="range" id="perilla" min="0" max="500" value="250">
+            </div>
+        </div>
+
+        <div class="seccion2">
+            <div class="contenedor">
+
+                <div class="panel-puerta"> 
+                    <div class="iconos">
+                        <img src="img/salvo.png" class="activo"  id="verde">
+                        <img src="img/advertencia.png"  id ="amarillo">
+                        <img src="img/peligro.png"  id="rojo">
+                        <audio id="alarma">
+                            <source src="alertas/alertas.mp3" type="audio/mpeg">
+                        </audio>
+
+                    </div>
+                    <div class="puerta">
+                        <img src="img/puerta (2).png">
+                    </div>
+                    <button id="btnSupervivientes">Supervivientes</button>
+
+                <div id="modal" class="modal">
+                    <div class="modal-contenido">
+                        <h2>Supervivientes</h2>
+
+                        <div id="listaSupervivientes"></div>
+
+                        <button id="btnAgregar" onclick="agregarSuperviviente()">Agregar</button>
+
+                        <button class="btnCerrar" onclick="cerrarModal()">Cerrar</button>
+                    </div>
+                    
+                </div>
+                    
+                </div>
+                <button class="cambiar" onclick="cambiarSemaforo()"></button>
+            </div>
+        </div> 
+
+        <div class="seccion3">
+            <div id="contenedorBarra">
+                <div id="barraComida"></div>
+                <div class="info">
+                    &#127860<br>
+                    <span id="kilos">500Kg</span><br>
+                    <span id="porcentajeK">100%</span>
+                </div>
+            </div>
+            <div class="control">
+                <input type="range" id="perillaC" min="0" max="500" value="250">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
